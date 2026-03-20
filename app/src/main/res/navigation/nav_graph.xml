@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.hotel.app.presentation.maps.MapFragment"
+        android:label="Карта" />
+
+    <fragment
+        android:id="@+id/busScheduleFragment"
+        android:name="com.hotel.app.presentation.transport.BusScheduleFragment"
+        android:label="Транспорт" />
+
+    <fragment
+        android:id="@+id/restaurantFragment"
+        android:name="com.hotel.app.presentation.restaurant.RestaurantFragment"
+        android:label="Ресторан" />
+
+</navigation>

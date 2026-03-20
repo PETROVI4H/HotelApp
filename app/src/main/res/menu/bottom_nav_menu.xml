@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mapFragment"
+        android:icon="@android:drawable/ic_dialog_map"
+        android:title="Карта" />
+
+    <item
+        android:id="@+id/busScheduleFragment"
+        android:icon="@android:drawable/ic_menu_directions"
+        android:title="Транспорт" />
+
+    <item
+        android:id="@+id/restaurantFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Ресторан" />
+
+</menu>
